@@ -1,0 +1,1 @@
+White Sun is the main star of the system
